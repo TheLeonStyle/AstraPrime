@@ -1,0 +1,48 @@
+@font-face {
+	font-family: "Akrobat";
+	font-weight: 400;
+	src:
+		url("/fonts/Akrobat/Akrobat-Regular.woff2") format("woff2"),
+		url("/fonts/Akrobat/Akrobat-Regular.woff") format("woff");
+}
+
+@font-face {
+	font-family: "Akrobat";
+	font-weight: 700;
+	src:
+		url("/fonts/Akrobat/Akrobat-Bold.woff2") format("woff2"),
+		url("/fonts/Akrobat/Akrobat-Bold.woff") format("woff");
+}
+
+@font-face {
+	font-family: "Akrobat";
+	font-weight: 800;
+	src:
+		url("/fonts/Akrobat/Akrobat-Extrabold.woff2") format("woff2"),
+		url("/fonts/Akrobat/Akrobat-Extrabold.woff") format("woff");
+}
+
+@font-face {
+	font-family: "Magistral";
+	font-weight: 400;
+	src:
+		url("/fonts/Magistral/MagistralC.woff2") format("woff2"),
+		url("/fonts/Magistral/MagistralC.woff") format("woff");
+}
+
+@font-face {
+	font-family: "Magistral";
+	font-weight: 700;
+	src:
+		url("/fonts/Magistral/MagistralC-Bold.woff2") format("woff2"),
+		url("/fonts/Magistral/MagistralC-Bold.woff") format("woff");
+}
+
+@font-face {
+	font-family: "Icon-fonts";
+	src:
+		url("/fonts/Icon-fonts/icon-fonts.woff2") format("woff2"),
+		url("/fonts/Icon-fonts/icon-fonts.woff") format("woff"),
+		url("/fonts/Icon-fonts/icon-fonts.eot") format("embedded-opentype"),
+		url("/fonts/Icon-fonts/icon-fonts.ttf") format("truetype");
+}
